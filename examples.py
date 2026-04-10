@@ -48,3 +48,6 @@
 # favourtite_number = 69
 # message = "my favourite number is " + str(favourtite_number)
 # print(message)
+print("hello world")
+max = 10 
+print(max)
