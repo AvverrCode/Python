@@ -19,7 +19,7 @@
 # message = "my friend name is "+names[2].title()+"."
 # print(message)
 
-# vehicles = ['car', 'helicopter', 'aeroplane', 'bike']
+# vehicles = ['car', 'helicopter', 'airplane', 'bike']
 # message0 = "i want to own a "+vehicles[0]+"."
 # message1 = "i want to own a "+vehicles[1]+"."
 # message2 = "i want to own a "+vehicles[2]+"."
@@ -34,11 +34,11 @@
 # name.append('ishu')
 # print(name)
 
-# motercyles = []
-# motercyles.append('honda')
-# motercyles.append('yamaha')
-# motercyles.append('suzuki')
-# print(motercyles)
+# motorcycles = []
+# motorcycles.append('honda')
+# motorcycles.append('yamaha')
+# motorcycles.append('suzuki')
+# print(motorcycles)
 
 # name = ['aakarsh','shree']
 # name.insert(0, 'ishu')
@@ -54,6 +54,18 @@
 # print(name)
 # print(popped_name)
 
-motorcycles = ['honda', 'yamaha', 'suzuki']
-last_owned = motorcycles.pop()
-print("The last motorcycle I owned was a " + last_owned.title() + ".")
+# motorcycles = ['honda', 'yamaha', 'suzuki']
+# print(motorcycles)
+# last_owned = motorcycles.pop()
+# print(motorcycles)
+# print("The last motorcycle I owned was a " + last_owned.title() + ".")
+# first_owned = motorcycles.pop(0)
+# print(motorcycles)
+# print("The first motercycle I owned was a "+first_owned.title()+".")
+
+motorcycles = ['honda', 'yamaha', 'suzuki', 'ducati']
+print(motorcycles)
+too_expensive = 'ducati'
+motorcycles.remove(too_expensive)
+print(motorcycles)
+print("A " + too_expensive.title() + " is too expensive for me.")
