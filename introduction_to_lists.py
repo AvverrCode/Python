@@ -190,69 +190,69 @@
 
 
 
-#create a list of languages
-languages = ['Python', 'Spanish', 'Java', 'Hindi', 'C++']
-print("original list:")
-print(languages)
+# #create a list of languages
+# languages = ['Python', 'Spanish', 'Java', 'Hindi', 'C++']
+# print("original list:")
+# print(languages)
 
-#1. Accessing elements using index
-print("\nThe first language in the list is: "+languages[0])
+# #1. Accessing elements using index
+# print("\nThe first language in the list is: "+languages[0])
 
-#2. Modifying an element using index
-languages[1] = 'English'
-print("\nUpdated list after changing Spanish to English")
-print(languages)
+# #2. Modifying an element using index
+# languages[1] = 'English'
+# print("\nUpdated list after changing Spanish to English")
+# print(languages)
 
-#3. Append() - used for adding a element at the end
-languages.append('French')
-print("\nList after append()")
-print(languages)
+# #3. Append() - used for adding a element at the end
+# languages.append('French')
+# print("\nList after append()")
+# print(languages)
 
-#4. Insert() - used for adding an element to a certain position in the list
-languages.insert(2, 'Urdu')
-print("\nList after insert()")
-print(languages)
+# #4. Insert() - used for adding an element to a certain position in the list
+# languages.insert(2, 'Urdu')
+# print("\nList after insert()")
+# print(languages)
 
-#5. Del statement - used for removing an element from the list
-del languages[2]
-print("\nAfter deleting urdu, 3rd element from list")
-print(languages)
+# #5. Del statement - used for removing an element from the list
+# del languages[2]
+# print("\nAfter deleting urdu, 3rd element from list")
+# print(languages)
 
-#6. Pop() - used for removing the last element and storing it
-favourite_language = languages.pop(3)
-print("\nMy all time favourite language is: "+ favourite_language)
-print("\nNew list of language after pop is:")
-print(languages)
+# #6. Pop() - used for removing the last element and storing it
+# favourite_language = languages.pop(3)
+# print("\nMy all time favourite language is: "+ favourite_language)
+# print("\nNew list of language after pop is:")
+# print(languages)
 
-#7. Remove()- used for removing an element by value
-languages.remove('C++')
-print("\nList after removing C++")
-print(languages)
+# #7. Remove()- used for removing an element by value
+# languages.remove('C++')
+# print("\nList after removing C++")
+# print(languages)
 
-#8. Sorted(list) - Alphabetical order without modifying original
-print("\nTemporary alphabetical order")
-print(sorted(languages))
+# #8. Sorted(list) - Alphabetical order without modifying original
+# print("\nTemporary alphabetical order")
+# print(sorted(languages))
 
-#9. Sorted(list, reverse=True) - Reversed alphabetical order without modifying original
-print("\nTemporary alphabetical order in reverse")
-print(sorted(languages, reverse=True))
+# #9. Sorted(list, reverse=True) - Reversed alphabetical order without modifying original
+# print("\nTemporary alphabetical order in reverse")
+# print(sorted(languages, reverse=True))
 
 
-#10. Len() - used for finding the length of the list
-print("\nThe number of languages in the list: ")
-print(len(languages))
+# #10. Len() - used for finding the length of the list
+# print("\nThe number of languages in the list: ")
+# print(len(languages))
 
-#111. list.reverse() - reversing the  original list order permanently 
-languages.reverse()
-print("\nList after reverse(): ")
-print(languages)
+# #111. list.reverse() - reversing the  original list order permanently 
+# languages.reverse()
+# print("\nList after reverse(): ")
+# print(languages)
 
-#12. list.sort() - used to permanently sort the list alphabetically 
-languages.sort()
-print("\nThis is after sorting the list alphabetically permanently")
-print(languages)
+# #12. list.sort() - used to permanently sort the list alphabetically 
+# languages.sort()
+# print("\nThis is after sorting the list alphabetically permanently")
+# print(languages)
 
-#13. language.sort(reverse=True) -  Reversed alphabetical order without modifying original
-languages.sort(reverse=True)
-print("\nThis is after sorting the list alphabetically in reverse permanently")
-print(languages)
+# #13. language.sort(reverse=True) -  Reversed alphabetical order without modifying original
+# languages.sort(reverse=True)
+# print("\nThis is after sorting the list alphabetically in reverse permanently")
+# print(languages)
