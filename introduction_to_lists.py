@@ -242,7 +242,7 @@
 # print("\nThe number of languages in the list: ")
 # print(len(languages))
 
-# #111. list.reverse() - reversing the  original list order permanently 
+# #11. list.reverse() - reversing the  original list order permanently 
 # languages.reverse()
 # print("\nList after reverse(): ")
 # print(languages)
